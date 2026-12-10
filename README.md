@@ -3,6 +3,7 @@
 Hands-on labs I built to practice entry-level IT support skills. Each lab folder has the goal, steps, screenshots, and the problems I ran into and solved.
 
 **Environment:** VirtualBox on Windows 11, Windows Server 2025, Windows 11 Enterprise client
+
 **Scenario:** I act as the helpdesk technician for "Redmond Supply Co.," a fictional 25-person company.
 
 ## Labs
