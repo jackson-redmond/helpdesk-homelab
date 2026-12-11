@@ -17,4 +17,5 @@ Hands-on labs I built to practice entry-level IT support skills. Each lab folder
 
 ## About me
 Jackson Redmond | CompTIA A+ | A.A.S. in Information Technology | Columbus, GA
+
 [LinkedIn](https://linkedin.com/in/jackson-redmond)
