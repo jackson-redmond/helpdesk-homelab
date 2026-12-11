@@ -13,7 +13,7 @@ Hands-on labs I built to practice entry-level IT support skills. Each lab folder
 | 1 | Active Directory domain | Users, groups, Group Policy, DHCP, shared folders, domain join | In progress |
 | 2 | Helpdesk ticketing system | Ticket handling, priorities, documentation | Planned |
 | 3 | Microsoft 365 / Entra ID admin | Licensing, MFA, mailboxes, groups | Planned |
-| 4 | Troubleshooting series | DNS, disk, print, profile, and network fixes with KB articles | Planned |
+| 4 | Cisco networking (Packet Tracer) | VLANs, DHCP, routing, network troubleshooting | Planned |
 
 ## About me
 Jackson Redmond | CompTIA A+ | A.A.S. in Information Technology | Columbus, GA
